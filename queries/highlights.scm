@@ -306,6 +306,8 @@
 "pscost" @keyword
 "PSDOWN" @keyword
 "psdown" @keyword
+"PSFMMPROCS" @keyword
+"psfmmprocs" @keyword
 "PSGET" @keyword
 "psget" @keyword
 "PSHALO" @keyword
@@ -338,6 +340,12 @@
 "psslice" @keyword
 "PSSUM" @keyword
 "pssum" @keyword
+"PSSUMSEQ" @keyword
+"pssumseq" @keyword
+"PSTREEALL" @keyword
+"pstreeall" @keyword
+"PSTREESET" @keyword
+"pstreeset" @keyword
 "PSUP" @keyword
 "psup" @keyword
 "PSWRITE" @keyword

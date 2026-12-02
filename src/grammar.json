@@ -821,6 +821,14 @@
         },
         {
           "type": "STRING",
+          "value": "PSFMMPROCS"
+        },
+        {
+          "type": "STRING",
+          "value": "psfmmprocs"
+        },
+        {
+          "type": "STRING",
           "value": "PSGET"
         },
         {
@@ -946,6 +954,30 @@
         {
           "type": "STRING",
           "value": "pssum"
+        },
+        {
+          "type": "STRING",
+          "value": "PSSUMSEQ"
+        },
+        {
+          "type": "STRING",
+          "value": "pssumseq"
+        },
+        {
+          "type": "STRING",
+          "value": "PSTREEALL"
+        },
+        {
+          "type": "STRING",
+          "value": "pstreeall"
+        },
+        {
+          "type": "STRING",
+          "value": "PSTREESET"
+        },
+        {
+          "type": "STRING",
+          "value": "pstreeset"
         },
         {
           "type": "STRING",
